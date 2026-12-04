@@ -1,0 +1,74 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f3f6fa;
+  color: #1d2939;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+  width: min(760px, calc(100% - 32px));
+  margin: 40px auto;
+}
+header { margin-bottom: 24px; }
+.eyebrow { color: #2457d6; font-size: 12px; font-weight: bold; letter-spacing: 1px; }
+h1 { margin: 8px 0; font-size: 32px; }
+.subtitle, .muted { color: #667085; }
+.panel {
+  background: white;
+  border: 1px solid #e4e7ec;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 16px 0;
+}
+h2 { margin-top: 0; font-size: 19px; }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+label { display: grid; gap: 6px; font-size: 13px; font-weight: bold; }
+label.full { grid-column: 1 / -1; }
+input, textarea {
+  width: 100%;
+  border: 1px solid #d0d5dd;
+  border-radius: 7px;
+  padding: 11px;
+  font-size: 14px;
+  font-family: inherit;
+}
+textarea { resize: vertical; }
+button {
+  border: 0;
+  border-radius: 7px;
+  padding: 11px 16px;
+  background: #2457d6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { background: #194768; }
+form button { align-self: end; justify-self: start; }
+.secondary { background: #eef2ff; color: #2446a8; }
+.secondary:hover { background: #e0e7ff; }
+.list-heading { display: flex; align-items: center; justify-content: space-between; }
+.note-list { list-style: none; padding: 0; margin: 12px 0 0; }
+.note-list li {
+  border-top: 1px solid #eaecf0;
+  padding: 13px 2px;
+}
+.note-title { display: block; font-weight: bold; }
+.note-category {
+  display: inline-block;
+  background: #eef2ff;
+  color: #2446a8;
+  border-radius: 20px;
+  padding: 2px 10px;
+  font-size: 11px;
+  font-weight: bold;
+  margin-top: 6px;
+}
+.note-content { display: block; color: #475467; font-size: 14px; margin-top: 6px; white-space: pre-wrap; }
+.note-date { display: block; color: #98a2b3; font-size: 12px; margin-top: 6px; }
+#message { min-height: 18px; font-size: 13px; }
+footer { text-align: center; color: #98a2b3; font-size: 12px; padding: 18px; }
+@media (max-width: 560px) {
+  form { grid-template-columns: 1fr; }
+  h1 { font-size: 27px; }
+  .container { margin-top: 24px; }
+}

@@ -151,13 +151,13 @@ Add these under **Settings → Secrets and variables → Actions**:
 
 ## Verification
 
-Replace `<EC2_PUBLIC_IP>` with your instance address:
+Live deployment (AWS EC2):
 
 | Check | URL |
 |---|---|
-| Frontend | `http://<EC2_PUBLIC_IP>/` |
-| Health | `http://<EC2_PUBLIC_IP>/api/health` |
-| Notes API | `http://<EC2_PUBLIC_IP>/api/notes` |
+| Frontend | <http://3.106.125.23/> |
+| Health | <http://3.106.125.23/api/health> |
+| Notes API | <http://3.106.125.23/api/notes> |
 
 On the server:
 

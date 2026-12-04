@@ -19,7 +19,6 @@ Users can create notes with a title, category and content, and browse them in a 
 - [Verification](#verification)
 - [Troubleshooting](#troubleshooting)
 - [Limitations](#limitations)
-- [Cleanup](#cleanup)
 
 ## Features
 
@@ -184,7 +183,3 @@ docker compose -f ~/devops-notes-project/docker-compose.yml logs -f --tail=50
 - Traffic is plain HTTP; there is no TLS.
 - Images are tagged `latest` only, so there is no versioned rollback.
 - SSH is open to the world so hosted runners can reach the server. For production, restrict access and add a TLS-terminating proxy.
-
-## Cleanup
-
-When finished, terminate the EC2 instance (**EC2 → Instances → Instance state → Terminate**) to avoid ongoing charges for storage and public IPv4 addresses.
